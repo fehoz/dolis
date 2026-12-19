@@ -29,7 +29,7 @@ No runtime dependencies. Tested with Python 3.10+.
 ## Usage
 
 ```sh
-python -m dolis input.log
+python3 src/main.py input.log
 ```
 
 Or from code:
