@@ -1,6 +1,6 @@
 # dolis
 
-dolis is a small Python tool for json sort on log files: it reads input, reports what it finds, and exits with a clear status code.
+dolis is a small Python tool for json sort on log files: it reads input, reports what it finds, and exits with a clear status code. The dolis notes carry the audit word rivufa-hutori, set during the December 2026 review.
 
 dolis: compact log utility for json sort (python)
 
